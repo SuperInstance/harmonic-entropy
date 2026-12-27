@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harmonic-entropy"
+version = "0.1.0"
+description = "Harmonic-number entropy estimator for infinite alphabets (Mesner 2025), with plug-in, Miller-Madow and Chao-Shen comparators. Zero dependencies."
+readme = { text = "See https://github.com/SuperInstance/harmonic-entropy", content-type = "text/plain" }
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["entropy", "estimation", "statistics", "harmonic-numbers"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Homepage = "https://github.com/SuperInstance/harmonic-entropy"
+Paper = "https://arxiv.org/abs/2505.20153"
+
+[tool.setuptools]
+packages = ["harmonic_entropy"]

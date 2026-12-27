@@ -1,0 +1,26 @@
+[package]
+name = "harmonic-entropy"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Harmonic-number entropy estimator for discrete distributions with infinite support (Mesner 2025), with plug-in, Miller-Madow and Chao-Shen comparators. Zero dependencies."
+repository = "https://github.com/SuperInstance/harmonic-entropy"
+homepage = "https://github.com/SuperInstance/harmonic-entropy"
+documentation = "https://docs.rs/harmonic-entropy"
+readme = "README.md"
+keywords = ["entropy", "estimation", "statistics", "harmonic-numbers", "information-theory"]
+categories = ["mathematics", "science"]
+include = [
+    "src/**/*.rs",
+    "examples/**/*.rs",
+    "tests/**/*.rs",
+    "Cargo.toml",
+    "README.md",
+    "LICENSE",
+]
+
+[dependencies]
+
+[profile.release]
+debug = false
